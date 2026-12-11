@@ -44,6 +44,10 @@ cp .env.example .env
 
 #### Configure environment variables
 
+* Register for a free [MongoDB Atlas account](https://www.mongodb.com/products/platform/atlas-database): A cloud-based MongoDB account for creating your database and managing data.
+* Or [create an Atlas Ephemeral Cluster](https://www.mongodb.com/docs/atlas/tutorial/create-ephemeral-cluster/), a temporary Atlas Free cluster that you can claim within 7 days to convert into a standard Free cluster.
+
+
 Update the `.env` file with your configuration:
 
 ```txt
